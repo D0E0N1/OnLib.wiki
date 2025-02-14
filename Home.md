@@ -4,7 +4,7 @@
 
 [Алдеров Икрам Назимович](https://github.com/D0E0N1/) 
 
-Елачев Никита Андреевич 
+[Елачев Никита Андреевич](https://github.com/NikitaElachev) 
 
 [Квакин Семен Дмитриевич](https://github.com/SemyonKvakin)
 ## Документация
