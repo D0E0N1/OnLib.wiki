@@ -19,6 +19,6 @@
 ![USECASE](https://github.com/user-attachments/assets/edd28685-547c-4139-83c5-7bdcffac36da)
 
 ## Ход работы
-# 08.02 - 15.02
+### 08.02 - 15.02
 1. Организация Wiki - Алдеров Икрам
 2. Организация Git - Алдеров Икрам
