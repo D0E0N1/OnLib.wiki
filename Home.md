@@ -16,6 +16,6 @@
 ### Диаграмма классов Сервер
 ### Диаграмма классов Клиент
 ### Диаграмма прецендентов использования ( UseCase диаграмма )
-![USECASE](https://github.com/user-attachments/assets/6e684b4d-a8e3-425c-a829-bdef9a0eb182)
+![USECASE](https://github.com/user-attachments/assets/edd28685-547c-4139-83c5-7bdcffac36da)
 
 ## Ход работы
