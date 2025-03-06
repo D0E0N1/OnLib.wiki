@@ -14,7 +14,13 @@
 [Квакин Семен Дмитриевич](https://github.com/SemyonKvakin)
 ## Документация
 ### Диаграмма классов Сервер
+![Диаграмма классов сервера](https://github.com/user-attachments/assets/f8542f79-4d87-43bc-a692-43d4b33dfd7c)
+
+
 ### Диаграмма классов Клиент
+![Диаграмм классов клиента](https://github.com/user-attachments/assets/4588f4b5-31d0-45c6-b1d1-ac44728ff42f)
+
+
 ### Диаграмма прецендентов использования ( UseCase диаграмма )
 ![USECASE](https://github.com/user-attachments/assets/edd28685-547c-4139-83c5-7bdcffac36da)
 
